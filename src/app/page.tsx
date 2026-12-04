@@ -266,6 +266,24 @@ export default function Home() {
           <p>A look at how we transform business challenges into scalable technical solutions.</p>
         </div>
         <div className={styles.featuredGrid}>
+          <Link href="/case-studies/4-learning-naturally" className={styles.featuredCard}>
+            <div className={styles.featuredImagePlaceholder} style={{ padding: 0, position: 'relative' }}>
+              <Image 
+                src="/images/4ln-home.webp"
+                alt="4 Learning Naturally WordPress & WooCommerce Website"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                style={{ objectFit: 'contain', padding: '2rem 0' }}
+              />
+            </div>
+            <div className={styles.featuredContent}>
+              <h3>4 Learning Naturally — EdTech &amp; Digital Publishing</h3>
+              <p>We built a dyslexia-friendly custom WordPress theme and WooCommerce digital download store delivering multisensory children&apos;s eBooks and printable learning games.</p>
+              <div className={styles.techTags}>
+                <span>Custom WordPress</span><span>WooCommerce Digital</span><span>Accessible UX</span>
+              </div>
+            </div>
+          </Link>
           <Link href="/case-studies/work-n-wear" className={styles.featuredCard}>
             <div className={styles.featuredImagePlaceholder} style={{ padding: 0, position: 'relative' }}>
               <Image 
@@ -299,24 +317,6 @@ export default function Home() {
               <p>We built a bespoke digital platform with local SEO dominance and dynamic social media management for Atlanta&apos;s premier custom framing gallery.</p>
               <div className={styles.techTags}>
                 <span>Custom Web</span><span>Local SEO</span><span>Social Media</span>
-              </div>
-            </div>
-          </Link>
-          <Link href="/case-studies/iv-uniforms" className={styles.featuredCard}>
-            <div className={styles.featuredImagePlaceholder} style={{ padding: 0, position: 'relative' }}>
-              <Image 
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/iv-uniforms.webp"
-                alt="IV Uniforms E-commerce Website"
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                style={{ objectFit: 'contain', padding: '2rem 0' }}
-              />
-            </div>
-            <div className={styles.featuredContent}>
-              <h3>IV Uniforms — E-commerce</h3>
-              <p>We built a custom WooCommerce platform with Canada Post shipping calculations and localized Jamatkhana pickup selectors to streamline distribution.</p>
-              <div className={styles.techTags}>
-                <span>WooCommerce</span><span>Canada Post API</span><span>Checkout Logistics</span>
               </div>
             </div>
           </Link>

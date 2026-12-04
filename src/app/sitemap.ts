@@ -57,6 +57,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/web-design/orillia',
     '/web-design/owen-sound',
     // Case Studies
+    '/case-studies/4-learning-naturally',
     '/case-studies/work-n-wear',
     '/case-studies/tuxedo-frame-gallery',
     '/case-studies/iv-uniforms',
