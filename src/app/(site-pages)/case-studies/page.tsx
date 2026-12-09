@@ -58,7 +58,7 @@ export default function CaseStudiesPage() {
             <div className={styles.caseStudyListContent}>
               <h2>4 Learning Naturally — Dyslexia-Friendly Storybook E-Commerce</h2>
               <p>
-                We partnered with certified teacher Ann Kristoff to design and build 4ln.ca — a bespoke, accessible WordPress theme (&ldquo;Beeclue Sprig&rdquo;) and WooCommerce digital product store. Featuring Atkinson Hyperlegible typography, calm warm paper palettes, and automated digital fulfillment via Stripe and Apple Pay, the platform delivers multisensory eBooks and printable learning games for young readers.
+                We partnered with certified teacher Ann Kristoff to design and build 4ln.ca — a bespoke, accessible WordPress theme (&ldquo;Beeclue Sprig&rdquo;) and WooCommerce digital product store. Featuring Atkinson Hyperlegible typography, calm sky-blue palettes, and automated digital fulfillment via Stripe and Apple Pay, the platform delivers multisensory eBooks and printable learning games for young readers.
               </p>
               <div>
                 <Link href="/case-studies/4-learning-naturally" className={styles.ctaButtonLight}>
@@ -71,7 +71,7 @@ export default function CaseStudiesPage() {
           <div className={styles.caseStudyListItem}>
             <div className={styles.caseStudyListImage}>
               <Image 
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-home.webp" 
+                src="/images/wnw-home.webp" 
                 alt="Work N Wear Shopify E-commerce Website" 
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -269,29 +269,6 @@ export default function CaseStudiesPage() {
               </p>
               <div>
                 <Link href="/case-studies/gir-security" className={styles.ctaButtonLight}>
-                  Read More <ArrowRight className={styles.arrow} size={20} />
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          <div className={styles.caseStudyListItem}>
-            <div className={styles.caseStudyListImage}>
-              <Image 
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/lbf-skin-clinic.webp" 
-                alt="LBF Skin Clinic Website" 
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                style={{ objectFit: "contain", padding: "2rem" }}
-              />
-            </div>
-            <div className={styles.caseStudyListContent}>
-              <h2>LBF Skin Clinic — Brand & Web Experience</h2>
-              <p>
-                We partnered with LBF Skin Clinic to build a strong and elegant digital presence that reflects their focus on beauty, skincare, and client trust. With a custom WordPress website, new logo design, and optimized Google Business Profile, we elevated their local visibility and bookings.
-              </p>
-              <div>
-                <Link href="/case-studies/lbf-skin-clinic" className={styles.ctaButtonLight}>
                   Read More <ArrowRight className={styles.arrow} size={20} />
                 </Link>
               </div>

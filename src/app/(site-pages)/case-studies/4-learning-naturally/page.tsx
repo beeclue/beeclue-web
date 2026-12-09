@@ -179,7 +179,7 @@ export default function FourLearningNaturallyCaseStudy() {
             <Palette className={styles.serviceIcon} />
             <h3>Custom WordPress Theme Architecture</h3>
             <p>
-              We developed a custom block theme paired with Elementor, crafting warm cream paper
+              We developed a custom block theme paired with Elementor, crafting soft sky-blue
               surfaces, arch-framed illustrations, and tactile category cards designed specifically
               around children&apos;s storytelling without bloated templates.
             </p>

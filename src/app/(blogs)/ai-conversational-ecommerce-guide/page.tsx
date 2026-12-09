@@ -224,7 +224,7 @@ export default function AIConversationalEcommerceGuide() {
           <div style={{ margin: '2.5rem 0', borderRadius: '16px', overflow: 'hidden', border: '1px solid var(--border)', background: 'rgba(255,255,255,0.02)' }}>
             <div style={{ position: 'relative', width: '100%', height: '420px', background: 'rgba(0,0,0,0.5)' }}>
               <Image
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-home-ai.webp"
+                src="/images/wnw-home-ai.webp"
                 alt="Work N Wear desktop homepage featuring the interactive AI shopping agent modal"
                 fill
                 sizes="(max-width: 1024px) 100vw, 800px"
@@ -276,7 +276,7 @@ export default function AIConversationalEcommerceGuide() {
           <div style={{ margin: '2.5rem 0', borderRadius: '16px', overflow: 'hidden', border: '1px solid var(--border)', background: 'rgba(255,255,255,0.02)' }}>
             <div style={{ position: 'relative', width: '100%', height: '420px', background: 'rgba(0,0,0,0.5)' }}>
               <Image
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-ai-mobile.webp"
+                src="/images/wnw-ai-mobile.webp"
                 alt="Work N Wear mobile experience showcasing the conversational AI assistant in action"
                 fill
                 sizes="(max-width: 1024px) 100vw, 800px"

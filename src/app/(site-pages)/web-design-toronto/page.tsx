@@ -208,7 +208,7 @@ export default function WebDesignTorontoPage() {
           <div className={styles.caseStudyListItem}>
             <div className={styles.caseStudyListImage}>
               <Image 
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-home.webp" 
+                src="/images/wnw-home.webp" 
                 alt="Work N Wear Canadian E-commerce Platform" 
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

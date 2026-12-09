@@ -172,7 +172,7 @@ export default function WebDesignForSalonsPage() {
         </div>
       </FadeIn>
 
-      {/* CASE STUDY FEATURE */}
+      {/* BOOKING & GROWTH FEATURE */}
       <FadeIn className={styles.luxuryIntro}>
         <div className={styles.luxuryBlobs}>
           <div className={styles.blob1}></div>
@@ -180,24 +180,24 @@ export default function WebDesignForSalonsPage() {
         </div>
         <div className={styles.luxuryIntroContent}>
           <div className={styles.luxuryText}>
-            <h2>Real Results: LBF Skin Clinic</h2>
+            <h2>Real Results for Salons &amp; Aesthetic Clinics</h2>
             <p>
-              We partnered with LBF Skin Clinic — a premium skincare and beauty business — to build a complete digital presence that reflects their expertise and attracts new clients through local search.
+              We partner with salons, barbershops, and skincare studios across Canada to replace slow template websites with booking-ready digital experiences that rank locally on Google.
             </p>
             <p>
-              The result: a stunning, conversion-optimized website paired with local SEO that drives real bookings. From brand identity to Google Business Profile optimization, we delivered a comprehensive solution tailored to the beauty industry.
+              The result: cohesive visual branding paired with local SEO and streamlined mobile appointment flows so clients book directly without phone tag.
             </p>
-            <Link href="/case-studies/lbf-skin-clinic" className={styles.learnMoreLink} style={{ marginTop: "1rem" }}>
-              Read the Full Case Study <ArrowRight size={16} />
+            <Link href="/case-studies" className={styles.learnMoreLink} style={{ marginTop: "1rem" }}>
+              Explore Our Case Studies <ArrowRight size={16} />
             </Link>
           </div>
           <div className={styles.luxuryCard}>
-            <h3>What We Delivered for LBF</h3>
+            <h3>What We Deliver</h3>
             <div className={styles.luxuryChecklist}>
-              <div className={styles.luxuryCheckItem}><CheckCircle2 size={24} color="var(--primary-light)" /><span>Custom WordPress Website Design</span></div>
+              <div className={styles.luxuryCheckItem}><CheckCircle2 size={24} color="var(--primary-light)" /><span>Custom Responsive Website Design</span></div>
               <div className={styles.luxuryCheckItem}><CheckCircle2 size={24} color="var(--primary-light)" /><span>Logo Design & Brand Identity</span></div>
               <div className={styles.luxuryCheckItem}><CheckCircle2 size={24} color="var(--primary-light)" /><span>Local SEO & Google Business Profile</span></div>
-              <div className={styles.luxuryCheckItem}><CheckCircle2 size={24} color="var(--primary-light)" /><span>Conversion-Focused Strategy</span></div>
+              <div className={styles.luxuryCheckItem}><CheckCircle2 size={24} color="var(--primary-light)" /><span>Conversion-Focused Booking Flow</span></div>
             </div>
           </div>
         </div>

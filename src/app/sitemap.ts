@@ -66,12 +66,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/case-studies/new-angkor-wat',
     '/case-studies/blues-contracting-services',
     '/case-studies/gir-security',
-    '/case-studies/lbf-skin-clinic',
     '/case-studies/sure-shot-photobooth',
     '/case-studies/consumerseva',
     // Products
     '/products/monexa',
     // Blogs
+    '/canadian-law-firm-website-design-laws-ux-blueprint',
     '/ontario-law-firm-website-playbook',
     '/shopify-vs-woocommerce-canada',
     '/ai-conversational-ecommerce-guide',

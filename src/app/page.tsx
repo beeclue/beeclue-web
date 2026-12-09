@@ -287,7 +287,7 @@ export default function Home() {
           <Link href="/case-studies/work-n-wear" className={styles.featuredCard}>
             <div className={styles.featuredImagePlaceholder} style={{ padding: 0, position: 'relative' }}>
               <Image 
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-home.webp"
+                src="/images/wnw-home.webp"
                 alt="Work N Wear Shopify E-commerce Website"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"

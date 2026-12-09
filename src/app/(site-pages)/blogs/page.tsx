@@ -33,6 +33,30 @@ export default function BlogsPage() {
       {/* BLOGS LIST */}
       <FadeIn className={styles.baseSection} style={{ paddingTop: "5vh" }}>
         <div className={styles.caseStudyList}>
+          {/* BLOG: CANADIAN LAW FIRM WEBSITE UX BLUEPRINT & LAWS */}
+          <div className={styles.caseStudyListItem}>
+            <div className={styles.caseStudyListImage} style={{ position: "relative" }}>
+              <Image
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=75"
+                alt="Modern glass conference room of a Canadian law firm office"
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                style={{ objectFit: "cover" }}
+              />
+            </div>
+            <div className={styles.caseStudyListContent}>
+              <h2>What a Canadian Law Firm Website Should Look Like in 2026: UX Blueprint &amp; Ontario / Federal Laws</h2>
+              <p>
+                A complete section-by-section visual UX blueprint for law firm websites alongside agency project expectations and all Ontario &amp; federal laws governing legal websites—covering LSO specialist titles, non-retainer disclaimers, AODA accessibility, federal CASL, PIPEDA, Quebec Law 25, Bill 96, and AI intake ethics.
+              </p>
+              <div>
+                <Link href="/canadian-law-firm-website-design-laws-ux-blueprint" className={styles.ctaButtonLight}>
+                  Read Article <ArrowRight className={styles.arrow} size={20} />
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* BLOG: GENERATIVE ENGINE OPTIMIZATION (GEO) FOR LOCAL SERVICE BUSINESSES */}
           <div className={styles.caseStudyListItem}>
             <div className={styles.caseStudyListImage} style={{ position: "relative" }}>

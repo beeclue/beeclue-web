@@ -228,12 +228,12 @@ export default function BlogPost() {
           </FadeIn>
 
           <FadeIn>
-            <h2>Inspiring Case Studies from the Beauty Industry</h2>
+            <h2>Real-World Digital Impact in the Beauty &amp; Wellness Industry</h2>
             <p>
-              To truly understand the transformative power of professional website development, look no further than real-world case studies within the beauty and wellness sector. Businesses that invest heavily in their digital infrastructure consistently see exponential returns on their investment through increased bookings, higher client retention rates, and massive improvements in operational efficiency.
+              To truly understand the transformative power of professional website development, look at how custom digital platforms reshape bookings across beauty, retail, and local service businesses. Practices that invest in clean, mobile-first infrastructure consistently see higher appointment volume, stronger client retention, and major reductions in front-desk scheduling overhead.
             </p>
             <p>
-              For example, consider the massive success we achieved with <a href="https://beeclue.com/case-studies/lbf-skin-clinic" target="_blank" rel="noopener noreferrer" className={blogStyles.internalLink}>LBF Skin Clinic</a>. By engineering a custom, high-converting digital platform that seamlessly integrated advanced booking capabilities and stunning visual portfolios, we were able to dramatically increase their online appointment generation while drastically reducing the administrative load on their front desk staff. The result was a highly scalable, automated digital machine that continuously drives their business forward.
+              Explore our latest client transformations on our <Link href="/case-studies" className={blogStyles.internalLink}>portfolio case studies</Link> page to see how engineered booking pathways and local SEO drive predictable inbound growth.
             </p>
           </FadeIn>
 

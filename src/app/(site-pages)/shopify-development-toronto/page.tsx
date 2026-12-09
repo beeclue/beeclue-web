@@ -587,7 +587,7 @@ export default function ShopifyDevelopmentTorontoPage() {
 
           <div style={{ position: "relative", borderRadius: "14px", overflow: "hidden", border: "1px solid rgba(255, 255, 255, 0.12)", boxShadow: "0 20px 40px rgba(0, 0, 0, 0.5)" }}>
             <Image
-              src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-home.webp"
+              src="/images/wnw-home.webp"
               alt="Work N Wear Shopify Storefront"
               width={700}
               height={450}

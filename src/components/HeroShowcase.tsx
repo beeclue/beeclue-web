@@ -35,7 +35,7 @@ const CASE_STUDIES: CaseStudySlide[] = [
     client: 'Work N Wear',
     industry: 'Shopify E-Commerce & Retail',
     domain: 'worknwear.ca',
-    image: 'https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-home.webp',
+    image: '/images/wnw-home.webp',
     metricValue: '3.2x',
     metricLabel: 'Online Revenue Growth',
     summary: 'High-converting Shopify platform with custom brand identity and AI shopping assistant.',

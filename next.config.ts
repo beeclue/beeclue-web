@@ -26,6 +26,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: '/case-studies/lbf-skin-clinic',
+        destination: '/case-studies',
+        permanent: true,
+      },
+      {
         source: '/19',
         destination: '/',
         permanent: true,

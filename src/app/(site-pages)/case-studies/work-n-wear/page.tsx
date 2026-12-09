@@ -105,7 +105,7 @@ export default function WorkNWearCaseStudy() {
           <div className={styles.aboutImageContainer}>
             <div style={{ borderRadius: "12px", overflow: "hidden", position: "relative", width: "100%", height: "420px", background: "rgba(255,255,255,0.02)", border: "1px solid var(--border)" }}>
               <Image 
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-home.webp" 
+                src="/images/wnw-home.webp" 
                 alt="Work N Wear Shopify Desktop Storefront Design" 
                 fill
                 priority
@@ -149,7 +149,7 @@ export default function WorkNWearCaseStudy() {
           }}>
             <div style={{ position: "relative", width: "100%", height: "340px", background: "rgba(0,0,0,0.4)" }}>
               <Image 
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-home-ai.webp" 
+                src="/images/wnw-home-ai.webp" 
                 alt="Work N Wear AI Shopping Agent Chat Assistant" 
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -179,7 +179,7 @@ export default function WorkNWearCaseStudy() {
           }}>
             <div style={{ position: "relative", width: "100%", height: "340px", background: "rgba(0,0,0,0.4)" }}>
               <Image 
-                src="https://cdn.jsdelivr.net/gh/beeclue/clients@main/self/wnw-ai-mobile.webp" 
+                src="/images/wnw-ai-mobile.webp" 
                 alt="Work N Wear Mobile AI Shopping Agent Experience" 
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
